@@ -4,7 +4,11 @@ Pull Request = pyydetään alkuperäistä tekijää muokkamaan Githubin hakemist
 
 Muutospyynnön jälkeen Pull Requestiä voidaan verrata alkuperäiseen koodiin ja siitä voidaan keskustella. Mikäli paranneltu koodi vaikuttaa hyvältä, alkuperäisen koodin tekijä hyväksyy Pull Requestin ja ja alkuperäistä Branchia (koodia) muutetaan sen mukaan.
 
-Jotta Pull Requestin voi tehdä, pitää ensin Forkata (suom. puukottaa koodia, eli tehdä oma muunnnos alkuperäisen hakemiston Branchista). Jos sinulla on kirjoitusoikeudet Branchiin, niin Forkkausta ei silloin tarvita.
+Jotta Pull Requestin voi tehdä, pitää ensin forkata (suom. puukottaa koodia, eli tehdä oma muunnnos alkuperäisen hakemiston Branchista). Jos sinulla on kirjoitusoikeudet Branchiin, niin Forkkausta ei silloin tarvita.
+
+## Branch
+
+Branch = haara - oksan haarat kuvaavat hyvin tätä sanaa. Samalla tavalla Githubissa ohjelmiston kehittämisessä voi olla monia erilaisia haaroja, joista yksi johtaa lopulliseen oikeaan (ohjelmisto)tuotteeseen. Branchit auttavat testaamaan erilaisia versioita koodista ilman, että se vaikuttaa Main Branchiin (päähaaraan). Kun tiimi kasvaa ja yhdessä projektissa työskentelee monta eri ihmistä, tarvitaan [Branching Strategy:ä](https://www.perforce.com/blog/vcs/best-branching-strategies-high-velocity-development), jotta työ pysyy kasassa ja kaikki tietävät miten kehitystä tehdään yhtenäisesti. 
 
  
 

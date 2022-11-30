@@ -3,9 +3,9 @@
 1. * install [Visual Studio Code](https://www.linuxcapable.com/how-to-install-visual-studio-code-on-almalinux-8/)
 
 1. * verify what is installed from terminal
-* git --version = 2.31.1
-* python --version = 3.9.14
-* node --version = not installed -> install -> v16.17.1
+* * git --version = 2.31.1
+* * python --version = 3.9.14
+* * node --version = not installed -> install -> v16.17.1
 
 1. * install tooling managing programmer tooling -> **en osannut**
 

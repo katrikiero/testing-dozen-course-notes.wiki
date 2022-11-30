@@ -3,9 +3,9 @@
 1. * install [Visual Studio Code](https://www.linuxcapable.com/how-to-install-visual-studio-code-on-almalinux-8/)
 
 1. * verify what is installed from terminal
-* * git --version = 2.31.1
-* * python --version = 3.9.14
-* * node --version = not installed -> install -> v16.17.1
+- git --version = 2.31.1
+- python --version = 3.9.14
+- node --version = not installed -> install -> v16.17.1
 
 1. * install tooling managing programmer tooling -> **en osannut**
 
@@ -36,7 +36,7 @@ installed python3-pip-21.2.3-6.el9.noarch.
 
 1. * create simple test_file.py with one test method def test_method(): pass -> ok
 
-1. * run tests from terminal with pytest test_file.py -> ok, notting happened 
+1. * run tests from terminal with pytest test_file.py -> ok, maybe notting happened 
 
 1. *  define pytest as test framework for test lab in vscode to see test_files and test_method() in runner -> selected bottle from the left and the configure pytest as a test framework and it opens a new tab on top "test_file.py"
 
@@ -48,9 +48,9 @@ installed python3-pip-21.2.3-6.el9.noarch.
 
 1. * clone a project from github and open that folder in vscode, sandbox with virtual environment as before - ok
 
-1. * make changes in files, try commit&sync in vscode
+1. * make changes in files, try commit&sync in vscode -> ok, tested and have to do a fork
 
-    to commit successfully, define git.name and git.email from terminal [how to](https://linuxize.com/post/how-to-configure-git-username-and-email/)
+to commit successfully, define git.name and git.email from terminal [how to](https://linuxize.com/post/how-to-configure-git-username-and-email/)
     to sync successfully, create keys for github access on git bash [how to](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
 Extra practice:

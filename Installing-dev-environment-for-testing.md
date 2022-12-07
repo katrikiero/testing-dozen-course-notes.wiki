@@ -2,21 +2,15 @@
 
 1. * install [Visual Studio Code](https://www.linuxcapable.com/how-to-install-visual-studio-code-on-almalinux-8/)
 
-1. * verify what is installed from terminal
-- git --version = 2.31.1
-- python --version = 3.9.14
-- node --version = not installed -> install -> v16.17.1
+2. * verify what is installed from terminal - if not, install these components
+- git --version = 2.31.1 Linux, 2.37.1 Apple
+- python --version = 3.9.14 Linux, 3.9.6 Mac
+- node --version = Linux: not installed -> install -> v16.17.1, Mac: install -> v18.12.1
 
-1. * install tooling managing programmer tooling -> **en osannut**
-
-1. * install tooling: git (win: download&install, mac: brew install git) -> **en osannut**
-
-1. * install programming languages: python - > v2022.18.2
-
-1. * install programming languages: nodejs -> version 1:16.17.1-1.el9_0.x86_64
+3. * install tooling managing programmer tooling -> **?**
 
 Extra:
-installed python3-pip-21.2.3-6.el9.noarch.
+installed python3-pip-21.2.3-6.el9.noarch on Linux
 
 ## Checklist for further configuring tooling:
 

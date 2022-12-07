@@ -44,16 +44,18 @@ installed python3-pip-21.2.3-6.el9.noarch on Linux
 
 1. * make changes in files, try commit&sync in vscode -> ok, tested and have to do a fork
 
-to commit successfully, define git.name and git.email from terminal [how to](https://linuxize.com/post/how-to-configure-git-username-and-email/)
-    to sync successfully, create keys for github access on git bash [how to](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+1. * to commit successfully, define git.name and git.email from terminal [how to](https://linuxize.com/post/how-to-configure-git-username-and-email/) - ok
+
+1. * to sync successfully, create keys for github access on git bash [how to](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) - ok
 
 Extra practice:
 
-    learn to navigate folders with cd .. and cd folder_name and check files in folder with win: dir, mac: ls / ls -la
+    learn to navigate folders with cd .. and cd folder_name and check files in folder with ls / ls -la
     learn to use autocomplete - write only max 3 letters and allow tab to autocomplete
 
-Extra test playwright operational without sample project:
+### Extra test playwright operational without sample project:
 
-    create test_playwright.py -file with from playwright_sync_api import Page and def test_pw(page: Page): and page.goto("https://exploratorytestingacademy.com") each on own line as the skeleton test case
-    run tests pytest --headed test_playwright.py
-    create pytest.ini -file with contents [pytest] and addopts = --headed --browser chromium --slowmo 2000 to continuously run tests showing the browser, using chromium and slowing steps by 2 seconds
+* create test_playwright.py -file with from playwright_sync_api
+* import Page and def test_pw(page: Page): and page.goto("https://exploratorytestingacademy.com") each on own line as the skeleton test case
+* run tests pytest --headed test_playwright.py
+* create pytest.ini -file with contents [pytest] and addopts = --headed --browser chromium --slowmo 2000 to continuously run tests showing the browser, using chromium and slowing steps by 2 seconds

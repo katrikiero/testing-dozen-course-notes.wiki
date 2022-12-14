@@ -37,3 +37,8 @@ Report the bugs we found in group assignment to Mural page.
 Link to Mural:
 
 https://app.mural.co/t/maaretp9875/m/maaretp9875/1671032744206/f83fde9feb3838955d077547d4086d5428c26052?sender=maaret6604
+
+First session testing:
+
+<img width="269" alt="image" src="https://user-images.githubusercontent.com/111054270/207701592-89481f84-4d86-4a97-9dcc-d20caa2eba1c.png">
+

@@ -11,3 +11,5 @@ Sieltä voi saada myös koulutusta tai palautetta.
 ### Bugbounty EU
 
 [Video aiheesta](https://www.youtube.com/watch?v=2e-DI9HH4AA)
+
+Tehdäkseen bugbountya, pitää olla mukana ohjelmassa, muutoin se on laitonta.

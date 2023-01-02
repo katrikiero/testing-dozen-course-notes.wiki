@@ -12,10 +12,6 @@ Branch = haara/oksa kuvaa hyvin tätä sanaa. Ohjelmiston kehittämisessä voi o
 
 ![image](https://user-images.githubusercontent.com/111054270/203510790-f6f5e3b4-2385-4180-a0ee-c9b09698e9cf.png)
 
-![image](https://user-images.githubusercontent.com/111054270/203529965-4a1ef516-e70b-4ef3-8bd5-ef11d9b4ab64.png)
-
-
-## Fork
 
 
 

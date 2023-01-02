@@ -12,6 +12,7 @@ Branch = haara/oksa kuvaa hyvin tätä sanaa. Ohjelmiston kehittämisessä voi o
 
 ![image](https://user-images.githubusercontent.com/111054270/203510790-f6f5e3b4-2385-4180-a0ee-c9b09698e9cf.png)
 
+<img width="391" alt="image" src="https://user-images.githubusercontent.com/111054270/210231068-e608c897-1539-4012-bba5-6e3c99b761d1.png">
 
 
 

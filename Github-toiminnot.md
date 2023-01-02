@@ -4,7 +4,7 @@ Pull Request = pyydetään alkuperäistä tekijää muokkamaan Githubin hakemist
 
 Muutospyynnön jälkeen Pull Requestiä voidaan verrata alkuperäiseen koodiin ja siitä voidaan keskustella. Mikäli paranneltu koodi vaikuttaa hyvältä, alkuperäisen koodin tekijä hyväksyy Pull Requestin ja alkuperäistä Branchia (koodia) muutetaan sen mukaan.
 
-Jotta Pull Requestin voi tehdä, pitää ensin forkata (suom. puukottaa koodia, eli tehdä oma muunnnos alkuperäisen hakemiston Branchista). Jos sinulla on kirjoitusoikeudet Branchiin, niin Forkkausta ei silloin tarvita.
+Jotta Pull Requestin voi tehdä, pitää ensin forkata (suom. puukottaa koodia, eli tehdä oma muunnnos alkuperäisen hakemiston Branchista). Jos sinulla on kirjoitusoikeudet Branchiin, niin Forkkausta ei tarvita.
 
 ## Branch
 

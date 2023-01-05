@@ -30,4 +30,6 @@ PHP
 
 Burp suite:lla pystyy selvittämään mitä pyyntöjä (request) ja vastauksia (response) koneet lähettävät toisilleen. Niistä selviää mm. sivuston käyttämä palvelimen tyyppi ja PHP-versio. Vanhat versiot voivat sisältää haavoittuvuuksia. jotka pystyy hakkeroimaan.
 
+[Opetusvideo Burp-suiten käytöstä](https://youtu.be/IWWYNDiwYOA)
+
 

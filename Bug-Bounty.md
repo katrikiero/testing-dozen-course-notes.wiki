@@ -28,7 +28,9 @@ PHP
 
 ## Työkaluja
 
-Burp suite:lla pystyy selvittämään mitä pyyntöjä (request) ja vastauksia (response) koneet lähettävät toisilleen. Niistä selviää mm. sivuston käyttämä palvelimen tyyppi ja PHP-versio. Vanhat versiot voivat sisältää haavoittuvuuksia. jotka pystyy hakkeroimaan.
+Burp suite:lla pystyy selvittämään mitä pyyntöjä (request) ja vastauksia (response) koneet lähettävät toisilleen. Niistä selviää mm. sivuston käyttämä palvelimen tyyppi ja PHP-versio. Vanhat versiot voivat sisältää haavoittuvuuksia. jotka pystyy hakkeroimaan. Ohjelmistolla voi myös toistaa ja testata komentoja ilman, että käyttää verkkosivujen frontendia (repeater).
+
+Burp shigella voi testata esim. SQL injections haavoittuvuuksia automaation avulla. Burp:lle ladataan tekstitiedosto, jossa on tunnetut haavoittuvuudet ja testataan, että löytääkö se niitä. Näin vältytään manuaaliselta testaukselta, joka veisi enemmän aikaa.
 
 [Opetusvideo Burp-suiten käytöstä](https://youtu.be/IWWYNDiwYOA)
 
